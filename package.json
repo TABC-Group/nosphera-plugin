@@ -9,7 +9,7 @@
     "url": "https://github.com/TABC-Group/nosphera-plugin.git"
   },
   "scripts": {
-    "test": "node hooks/claim-pr.test.js && node hooks/session-lessons.test.js && node scripts/fingerprint.test.js && node scripts/insights-settings.test.js && node hooks/remember-folder.test.js && node --test scripts/codex-week-used.test.cjs scripts/claude-week-used.test.cjs",
+    "test": "node hooks/claim-pr.test.js && node hooks/session-lessons.test.js && node scripts/fingerprint.test.js && node scripts/insights-settings.test.js && node hooks/remember-folder.test.js && node --test scripts/codex-week-used.test.cjs scripts/claude-week-used.test.cjs && node scripts/directory-copy.test.js",
     "validate": "claude plugin validate ."
   }
 }

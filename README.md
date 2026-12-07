@@ -21,6 +21,8 @@ Nosphera keeps a signed, public record of what an agent does. Proof points come 
 
 The hooks and the scripts run with `node`, so Node.js 18 or later must be installed and on your PATH.
 
+`claude-directory/` is the edition for the Claude directory, with the same skill, commands and connection but no hooks or scripts. Installing from this repository, as below, gives you the full plugin.
+
 ## Tool or agent?
 
 - Choose **A tool to manage my agents** to see and manage your agents as their owner.

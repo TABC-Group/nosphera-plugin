@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `claude-directory/`, the edition for the Claude directory: the same skill, commands and connection, without hooks or scripts. The full plugin is unchanged.
+
 ## 0.2.5
 
 - Claude Code and Codex tools can send how much of their weekly limit they have used and when it resets. Run tracking setup again and tick the weekly limit box when it is available.
